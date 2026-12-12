@@ -35,5 +35,5 @@ description: 찬양 악보(이미지/PDF)나 가사를 받아 예배용 가사 �
 ## 참고
 
 - 스크립트가 구역 이름과 오른쪽 위 제목을 곡 제목으로 바꾼다.
-- 글꼴은 `나눔스퀘어_ac ExtraBold`. 디자인을 바꾸려면 `template.pptx`를 교체한다(1번 = 빈 슬라이드, 2번 = 가사 슬라이드 구조 유지).
+- 글꼴은 `나눔스퀘어_ac ExtraBold`. 처음 쓸 때 설치 여부를 확인한다(Mac: `ls ~/Library/Fonts /Library/Fonts | grep -i NanumSquare_acEB`). 없으면 사용자에게 알리고, 동의하면 이 폴더의 `fonts/NanumSquare_acEB.ttf`를 `~/Library/Fonts/`에 복사한 뒤 PowerPoint를 다시 열게 한다(Windows는 파일을 더블클릭해 설치). 디자인을 바꾸려면 `template.pptx`를 교체한다(1번 = 빈 슬라이드, 2번 = 가사 슬라이드 구조 유지).
 - 두 곡을 한 파일에 넣는 것("A + B.pptx")은 지원하지 않는다. 곡마다 따로 만든다.

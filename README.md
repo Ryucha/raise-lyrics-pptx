@@ -27,7 +27,7 @@ Claude Code를 열고 악보 이미지를 붙여 넣은 뒤 "PPT 만들어줘"�
 
 - [Claude Code](https://claude.com/claude-code)
 - Python 3
-- 글꼴 `나눔스퀘어_ac ExtraBold` (없으면 다른 글꼴로 바뀌어 보입니다)
+- 글꼴 `나눔스퀘어_ac ExtraBold` — `fonts/NanumSquare_acEB.ttf`로 함께 들어 있습니다. 설치되어 있지 않으면 이 파일을 더블클릭해 설치하세요(없으면 다른 글꼴로 바뀌어 보입니다). 네이버 나눔글꼴이며 SIL Open Font License 1.1(`fonts/OFL.txt`)로 배포됩니다.
 - PowerPoint (자동으로 여는 단계는 Mac 기준)
 
 ## 디자인 바꾸기
