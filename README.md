@@ -9,7 +9,7 @@
 ## 설치
 
 ```bash
-git clone <이 저장소 주소> ~/.claude/skills/praise-lyrics-pptx
+git clone https://github.com/Ryucha/raise-lyrics-pptx.git ~/.claude/skills/praise-lyrics-pptx
 ```
 
 업데이트:
